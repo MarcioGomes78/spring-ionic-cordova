@@ -1,0 +1,7 @@
+{
+  "name": "SprigIonicCordova",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
